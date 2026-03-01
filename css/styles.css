@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-light: #ffffff;
+    --color-dark: #000000;
+    --color-gray: #777;
+    --border-thin: 1px solid #000;
+    --font-main: 'Courier New', Courier, monospace;
+
+    --input-padding: 12px;
+    --section-spacing: 30px;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-light);
+    color: var(--color-dark);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px; 
+    margin: 0 auto;
+}
+
+
+h1, h2, h3 {
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    padding-right: 20px;
+}
+
+
+
+.posts-container {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 25px;
+    
+}
+
+.post-card {
+    border: var(--border-thin);
+    padding: 25px;
+    background: transparent;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    height: auto;
+}
+
+.post-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-gray);
+}
+
+.post-card h3 {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+.post-card h3 span {
+    font-weight: bold;
+    color: var(--color-gray);
+}
+
+
+
+#post {
+    border: var(--border-thin);
+    padding: 30px;
+    margin-top: var(--section-spacing);
+    
+}
+
+#post p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+button {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    border: var(--border-thin);
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #333;
+}
+
+
+
+/* 768px */
+@media (min-width: 768px) {
+    .container {
+        max-width: 1000px; 
+    }
+
+    .posts-container {
+        grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); 
+        gap: 30px;
+    }
+}
+
+/* 1024px */
+@media (min-width: 1024px) {
+    .container {
+        max-width: 1200px; 
+    }
+
+    .posts-container {
+        grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    }
+}
+
+/* 1921px */
+@media (min-width: 1921px) {
+    body {
+        padding: 80px;
+    }
+    .container {
+        max-width: 1500px;
+    }
+}
+
+/* 2561px */
+@media (min-width: 2561px) {
+    body {
+        padding: 120px;
+    }
+    .container {
+        max-width: 1800px;
+    }
+}

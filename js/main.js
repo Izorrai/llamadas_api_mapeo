@@ -26,14 +26,17 @@ async function init() {
 }
 
 function renderPosts(posts) {
+    postsDiv.innerHTML = ''; 
+    
     posts.forEach(post => {
         const card = document.createElement('div');
         card.className = 'post-card';
-        card.innerHTML = `<h3>Titulo: <br>${post.title}</h3>`;
         
+        
+        card.innerHTML = `<h3><span>Título:</span> ${post.title}</h3>`;
         
         card.onclick = () => {
-            globalThis.location.href = `details.html?id=${post.id}`;
+            globalThis.location.href = `./details.html?id=${post.id}`;
         };
 
         postsDiv.appendChild(card);
