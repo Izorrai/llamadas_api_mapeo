@@ -29,7 +29,7 @@ function renderPosts(posts) {
     posts.forEach(post => {
         const card = document.createElement('div');
         card.className = 'post-card';
-        card.innerHTML = `<h3>${post.title}</h3>`;
+        card.innerHTML = `<h3>Titulo: <br>${post.title}</h3>`;
         
         
         card.onclick = () => {
