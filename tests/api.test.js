@@ -1,5 +1,5 @@
 
-import { randomBoolean } from './helpers/randomData.js';
+import { randomBoolean } from "../helpers/randomData.js";
 
 describe('Pruebas Ejercicio 2', () => {
     test('randomBoolean debería devolver siempre un tipo booleano', () => {
