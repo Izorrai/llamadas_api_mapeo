@@ -33,7 +33,7 @@ function renderPosts(posts) {
         
         
         card.onclick = () => {
-            globalThis.location.href = `detalle.html?id=${post.id}`;
+            globalThis.location.href = `details.html?id=${post.id}`;
         };
 
         postsDiv.appendChild(card);
